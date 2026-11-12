@@ -1,5 +1,7 @@
 Neste documento estão todas as fontes e portais de apoio que serão utilizados como base para o desenvolvimento do projeto.
 
+Essa linha de texto foi alterada como exemplo da branch (adição de novas fontes)
+
 1 - Fontes
 - Anuário Brasileiro de Segurança Pública (Fórum Brasileiro de Segurança Pública): publicação anual com indicadores de violência por unidade da federação, incluindo feminicídios, tentativas de feminicídio e medidas protetivas. As tabelas de cada edição podem ser baixadas no formato .xlsx. Disponível em: https://forumseguranca.org.br/publicacoes/anuario-brasileiro-de-seguranca-publica/.
 - Base de Dados e Notas Metodológicas dos Gestores Estaduais – Sinesp VDE (Ministério da Justiça e Segurança Pública): ocorrências informadas pelas secretarias estaduais de segurança pública ao Sistema Nacional de Informações de Segurança Pública, acompanhadas das notas metodológicas de cada estado. Disponível em: https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1/base-de-dados-e-notas-metodologicas-dos-gestores-estaduais-sinesp-vde-2022-e-2023.
