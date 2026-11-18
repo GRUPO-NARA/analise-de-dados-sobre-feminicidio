@@ -11,6 +11,8 @@ Adicionando uma nova fonte sobre Painel BI – Feminicídios no Estado do Maranh
 Fonte oficial: https://www.mpma.mp.br/painel-bi-feminicidios-no-estado-do-maranhao/
  
 
+- Censo Demográfico 2022 e PIB dos Municípios (IBGE, API SIDRA): população feminina, renda domiciliar per capita, pobreza, alfabetização e escolaridade por município, usados na análise socioeconômica ([feminicidio-definicao-e-determinantes.md](feminicidio-definicao-e-determinantes.md)). Disponível em: https://sidra.ibge.gov.br/.
+
 2 - Portais de Apoio
 - Painel de Dados do Ligue 180 (Ministério das Mulheres): reúne as denúncias de violência contra a mulher recebidas pela Central de Atendimento à Mulher. Disponível em: https://www.gov.br/mulheres/pt-br/ligue180/painel-de-dados.
 - Painel interativo no Looker Studio (antigo Data Studio). Disponível em: https://datastudio.google.com/u/0/reporting/81c89d4e-8795-4617-8228-30631f27e119/page/p_9y5z4947ed?s=qJE1yN6Jv8E.

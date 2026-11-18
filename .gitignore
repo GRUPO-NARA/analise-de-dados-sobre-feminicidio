@@ -1,0 +1,6 @@
+# Bases baixadas e saídas intermediárias (planilhas grandes, ~300 MB)
+dados/
+/.venv
+
+__pycache__/
+*.pyc
